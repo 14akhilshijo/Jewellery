@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: "Jewellery Store - Premium Jewelry Collection",
   description:
     "Discover our exquisite collection of fine jewelry including rings, necklaces, earrings, and more.",
+  authors: [{ name: "Akhil Shijo" }],
+  creator: "Akhil Shijo",
+  keywords: ["jewellery", "jewelry", "rings", "necklaces", "earrings", "premium", "Akhil Shijo"],
 };
 
 export default function RootLayout({

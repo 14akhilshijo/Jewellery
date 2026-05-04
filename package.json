@@ -1,6 +1,8 @@
 {
   "name": "jewellery-ecommerce",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "author": "Akhil Shijo",
+  "description": "A premium jewellery e-commerce platform built by Akhil Shijo (2023)",
   "private": true,
   "scripts": {
     "dev": "next dev",

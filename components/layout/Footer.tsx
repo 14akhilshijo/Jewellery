@@ -9,9 +9,14 @@ export default function Footer() {
           {/* About Section */}
           <div>
             <h3 className="text-xl font-bold mb-4">JEWELLERY</h3>
-            <p className="text-slate-400 text-sm mb-4">
-              We are a team of designers and developers that create high quality
-              e-commerce experiences and provide premium support to our customers.
+            <p className="text-slate-400 text-sm mb-2">
+              A premium jewellery e-commerce experience crafted with passion.
+              Designed &amp; developed by{" "}
+              <span className="text-primary font-semibold">Akhil Shijo</span>{" "}
+              in 2023.
+            </p>
+            <p className="text-slate-500 text-xs mb-4 italic">
+              Built with Next.js, Prisma &amp; Tailwind CSS
             </p>
             <div className="space-y-2 text-sm text-slate-400">
               <p>
@@ -126,7 +131,13 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-400">
-          <p>© {new Date().getFullYear()} Jewellery Store. All Rights Reserved.</p>
+          <div className="flex flex-col md:flex-row gap-2 md:gap-6 items-center">
+            <p>© 2023 Jewellery Store. All Rights Reserved.</p>
+            <p>
+              Designed &amp; Built by{" "}
+              <span className="text-primary font-semibold">Akhil Shijo</span>
+            </p>
+          </div>
           <div className="mt-4 md:mt-0">
             <img
               src="/img/payment.png"
